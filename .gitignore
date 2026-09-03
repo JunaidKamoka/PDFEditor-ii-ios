@@ -1,0 +1,55 @@
+# ---- macOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ---- Xcode ----
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+*.xcworkspace/xcuserdata/
+
+# Project file is generated from project.yml by XcodeGen (see release.sh).
+PDFEditor.xcodeproj/
+
+# ---- Build output ----
+build/
+dist/*.ipa
+
+# ---- Third-party sources / build products ----
+# MuPDF is cloned separately and built by build-ios.sh / build-ios-device.sh.
+mupdf/
+# Regenerated from the MuPDF slices by release.sh.
+Vendor/MuPDF.xcframework/
+# Intermediate OpenSSL build tree; only the xcframework + headers are needed.
+Vendor/openssl-build/
+
+# ---- Swift Package Manager ----
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+
+# ---- CocoaPods / Carthage (if ever used) ----
+Pods/
+Carthage/Build/
+
+# ---- Signing / secrets ----
+*.mobileprovision
+*.p12
+*.certSigningRequest
+.env
+.env.*
+
+# ---- Misc ----
+*.log
+onboarding-preview/__pycache__/
