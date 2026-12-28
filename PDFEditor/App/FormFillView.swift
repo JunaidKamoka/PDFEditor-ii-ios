@@ -7,10 +7,10 @@
 
 import SwiftUI
 
-private let ffRed = Color(red: 0.85, green: 0.13, blue: 0.13)
-/// OPAQUE light-red field fill — covers the value already baked into the page
+private let ffRed = acRed
+/// OPAQUE pale brick field fill — covers the value already baked into the page
 /// image so the live control's value doesn't overlap the rendered one.
-private let ffFieldBg = Color(red: 0.992, green: 0.933, blue: 0.933)
+private let ffFieldBg = Color(red: 0.976, green: 0.937, blue: 0.932)
 
 // pdf_widget_type values
 private enum WType { static let button = 1, checkbox = 2, combobox = 3, listbox = 4,

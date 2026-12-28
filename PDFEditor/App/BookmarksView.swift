@@ -6,7 +6,7 @@
 
 import SwiftUI
 
-private let bmRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let bmRed = acRed
 
 struct BookmarksView: View {
     let input: URL

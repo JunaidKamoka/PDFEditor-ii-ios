@@ -14,7 +14,7 @@ struct WatchRootView: View {
             List {
                 Section {
                     Button { handoff(.scan, "Scan started on iPhone") } label: {
-                        ToolRow(symbol: "doc.viewfinder", title: "Scan to PDF", tint: .red)
+                        ToolRow(symbol: "doc.viewfinder", title: "Scan to PDF", tint: Color("AccentColor"))
                     }
                     NavigationLink { QRGeneratorView() } label: {
                         ToolRow(symbol: "qrcode", title: "QR / Barcode", tint: .indigo)
@@ -99,7 +99,7 @@ struct RecentsView: View {
                         opened = name
                     } label: {
                         HStack(spacing: 10) {
-                            Image(systemName: "doc.text").foregroundStyle(.red).frame(width: 22)
+                            Image(systemName: "doc.text").foregroundStyle(Color("AccentColor")).frame(width: 22)
                             Text(name).font(.system(size: 14)).lineLimit(2)
                             if opened == name { Spacer(); Image(systemName: "checkmark").foregroundStyle(.green) }
                         }

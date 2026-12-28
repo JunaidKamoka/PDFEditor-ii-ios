@@ -6,7 +6,7 @@
 
 import SwiftUI
 
-private let cropRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let cropRed = acRed
 
 struct CropView: View {
     let input: URL

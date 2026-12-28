@@ -8,7 +8,7 @@
 
 import SwiftUI
 
-private let acrobatRedO = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let acrobatRedO = acRed
 
 struct OCRView: View {
     let input: URL

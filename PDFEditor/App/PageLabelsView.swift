@@ -6,7 +6,7 @@
 
 import SwiftUI
 
-private let plRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let plRed = acRed
 
 struct PageLabelsView: View {
     let input: URL

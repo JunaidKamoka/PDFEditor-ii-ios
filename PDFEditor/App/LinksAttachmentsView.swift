@@ -7,7 +7,7 @@
 import SwiftUI
 import UniformTypeIdentifiers
 
-private let laRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let laRed = acRed
 
 // MARK: - Links
 

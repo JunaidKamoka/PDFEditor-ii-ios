@@ -6,7 +6,7 @@
 
 import SwiftUI
 
-private let txtRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let txtRed = acRed
 
 struct TextToPDFView: View {
     let onOpen: (PDFFile) -> Void

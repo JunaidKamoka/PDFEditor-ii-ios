@@ -66,7 +66,7 @@ struct WalkthroughLayer: View {
 
     @State private var pulse = false
 
-    private let red = Color(red: 0.85, green: 0.13, blue: 0.13)
+    private let red = acRed
     private let radius: CGFloat = 16
 
     /// Padded halo around the target.

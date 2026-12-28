@@ -6,7 +6,7 @@
 
 import SwiftUI
 
-private let acrobatRed3 = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let acrobatRed3 = acRed
 
 enum SecurityMode { case protect, unlock }
 

@@ -20,7 +20,7 @@ import CoreImage
 import PhotosUI
 import UniformTypeIdentifiers
 
-private let trRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let trRed = acRed
 
 // MARK: - Languages Apple Translation supports
 

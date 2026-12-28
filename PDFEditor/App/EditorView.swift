@@ -169,7 +169,7 @@ struct EditorView: View {
     }
 
     private let palette: [Color] = [.yellow, .red, .green, .blue, .orange, .purple, .black]
-    private let accent = Color(red: 0.85, green: 0.13, blue: 0.13)   // Acrobat red
+    private let accent = acRed
 
     /// Annotation tools for the Markup toolbar, in a deliberate most-used-first
     /// order (Highlight · Draw · Sign first, then placement, text markup, shapes,

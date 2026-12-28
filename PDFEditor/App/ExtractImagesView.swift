@@ -6,7 +6,7 @@
 
 import SwiftUI
 
-private let exRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let exRed = acRed
 
 struct ExtractImagesView: View {
     let input: URL

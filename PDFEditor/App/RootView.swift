@@ -1078,7 +1078,7 @@ struct AppTabBar: View {
             Button { shell.showAdd = true } label: {                      // red rounded-square + FAB
                 PhIcon(PH.plus, size: 23).foregroundStyle(.white)
                     .frame(width: 50, height: 50)
-                    .background(LinearGradient(colors: [Color(red: 0.94, green: 0.27, blue: 0.25), Color(red: 0.78, green: 0.10, blue: 0.10)],
+                    .background(LinearGradient(colors: [acRedLight, acRedDeep],
                                                startPoint: .topLeading, endPoint: .bottomTrailing),
                                 in: RoundedRectangle(cornerRadius: 16, style: .continuous))
                     .shadow(color: acRed.opacity(0.40), radius: 10, y: 4)
@@ -1221,7 +1221,7 @@ struct HomeScreen: View {
             HStack(spacing: 14) {
                 ZStack {
                     RoundedRectangle(cornerRadius: 15, style: .continuous)
-                        .fill(LinearGradient(colors: [Color(red: 0.94, green: 0.27, blue: 0.25), Color(red: 0.78, green: 0.10, blue: 0.10)],
+                        .fill(LinearGradient(colors: [acRedLight, acRedDeep],
                                              startPoint: .topLeading, endPoint: .bottomTrailing))
                     PhIcon(PH.pdf, size: 26).foregroundStyle(.white)
                 }.frame(width: 50, height: 50)
@@ -1298,7 +1298,7 @@ struct HomeScreen: View {
 private struct ToolTile: View {
     let tool: HomeTool
     private var gradient: LinearGradient {
-        LinearGradient(colors: [Color(red: 0.94, green: 0.27, blue: 0.25), Color(red: 0.72, green: 0.10, blue: 0.10)],
+        LinearGradient(colors: [acRedLight, acRedDeep],
                        startPoint: .topLeading, endPoint: .bottomTrailing)
     }
     var body: some View {
@@ -1803,7 +1803,7 @@ struct SettingsView: View {
                 }
             }
             .padding(16)
-            .background(LinearGradient(colors: [Color(red: 0.94, green: 0.27, blue: 0.25), acRed],
+            .background(LinearGradient(colors: [acRedLight, acRed],
                                        startPoint: .topLeading, endPoint: .bottomTrailing),
                         in: RoundedRectangle(cornerRadius: 18, style: .continuous))
         }.buttonStyle(.plain)

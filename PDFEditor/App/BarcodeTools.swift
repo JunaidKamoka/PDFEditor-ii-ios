@@ -10,7 +10,7 @@ import CoreImage
 import CoreImage.CIFilterBuiltins
 import AVFoundation
 
-private let bcRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let bcRed = acRed
 
 enum BarcodeType: String, CaseIterable, Identifiable {
     case qr = "QR Code", code128 = "Barcode (128)", pdf417 = "PDF417", aztec = "Aztec"

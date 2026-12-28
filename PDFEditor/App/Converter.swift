@@ -107,7 +107,7 @@ enum ConvertFormat: String, CaseIterable, Identifiable {
     var isStext: Bool { self == .html || self == .xhtml || self == .text || self == .csv }
 }
 
-private let acrobatRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let acrobatRed = acRed
 
 // MARK: - Converter screen
 

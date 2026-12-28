@@ -7,7 +7,7 @@
 import SwiftUI
 import UniformTypeIdentifiers
 
-private let orgRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let orgRed = acRed
 
 struct OrgPage: Identifiable, Equatable {
     let id = UUID()

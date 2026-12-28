@@ -6,7 +6,7 @@
 
 import SwiftUI
 
-private let acrobatRed2 = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let acrobatRed2 = acRed
 
 struct ImagesToPDFView: View {
     @State var images: [UIImage]

@@ -10,7 +10,7 @@ import SwiftUI
 import StoreKit
 import UIKit
 
-private let obRed   = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let obRed   = acRed
 // File-format tint conventions (match the app's tools: Word=blue, Excel=green,
 // PowerPoint=orange). Generic format chips — not brand logos.
 private let fmtWord  = Color(red: 0.16, green: 0.34, blue: 0.62)

@@ -7,8 +7,20 @@
 import SwiftUI
 import StoreKit
 
-/// The app's single brand accent (Acrobat-style red).
-let acRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+/// Brand accent: brick red, #A42516.
+/// `acBrickUI` is the fixed swatch, for anything baked into an image or a PDF.
+/// `acRed` is what the chrome uses; it steps up one shade in dark mode so labels and
+/// glyphs stay readable on near-black surfaces.
+let acBrickUI = UIColor(red: 164 / 255, green: 37 / 255, blue: 22 / 255, alpha: 1)
+let acRedUI = UIColor { traits in
+    traits.userInterfaceStyle == .dark
+        ? UIColor(red: 200 / 255, green: 64 / 255, blue: 45 / 255, alpha: 1)
+        : acBrickUI
+}
+let acRed = Color(acRedUI)
+/// Lighter and deeper stops for the few gradient tiles (paywall, premium cards).
+let acRedLight = Color(red: 0.80, green: 0.27, blue: 0.19)
+let acRedDeep = Color(red: 0.56, green: 0.11, blue: 0.06)
 
 /// Ask for an App Store review. The SwiftUI `\.requestReview` environment action is
 /// iOS 16+, so go through StoreKit's `SKStoreReviewController`, which works on iOS 15.

@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-private let rdRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let rdRed = acRed
 
 struct RedactView: View {
     let input: URL

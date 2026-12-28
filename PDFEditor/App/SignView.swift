@@ -6,7 +6,7 @@
 
 import SwiftUI
 
-private let sgRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let sgRed = acRed
 
 struct SignView: View {
     let input: URL
@@ -202,7 +202,7 @@ struct SignView: View {
         let size = CGSize(width: 700, height: 260)
         let fmt = UIGraphicsImageRendererFormat.default(); fmt.opaque = false; fmt.scale = 3
         let img = UIGraphicsImageRenderer(size: size, format: fmt).image { _ in
-            let red = UIColor(red: 0.85, green: 0.13, blue: 0.13, alpha: 1)
+            let red = acBrickUI
             (name as NSString).draw(at: CGPoint(x: 10, y: 6),
                 withAttributes: [.font: UIFont.systemFont(ofSize: 60, weight: .bold), .foregroundColor: red])
             let sep = UIBezierPath(); sep.move(to: CGPoint(x: 10, y: 84)); sep.addLine(to: CGPoint(x: 690, y: 84))

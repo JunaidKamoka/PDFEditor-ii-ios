@@ -5,7 +5,7 @@
 
 import SwiftUI
 
-private let mdRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let mdRed = acRed
 
 struct MetadataView: View {
     let input: URL

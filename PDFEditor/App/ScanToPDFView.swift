@@ -8,7 +8,7 @@ import SwiftUI
 import VisionKit
 import UniformTypeIdentifiers
 
-private let scanRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let scanRed = acRed
 
 struct ScanToPDFView: View {
     let onOpen: (PDFFile) -> Void

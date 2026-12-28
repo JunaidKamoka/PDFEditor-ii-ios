@@ -7,7 +7,7 @@
 import SwiftUI
 import UniformTypeIdentifiers
 
-private let btRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let btRed = acRed
 
 enum BatchKind: String, CaseIterable, Identifiable {
     case compress = "Compress"

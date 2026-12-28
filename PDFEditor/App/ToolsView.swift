@@ -125,7 +125,7 @@ let toolMeta: [String: ToolMeta] = [
 
 let toolGroups: [ToolGroup] = [
     ToolGroup(title: "Batch", tools: [
-        PDFTool(title: "Batch Process",  glyph: PH.copy,     tint: .red,     kind: .batch),
+        PDFTool(title: "Batch Process",  glyph: PH.copy,     tint: acRed,   kind: .batch),
     ]),
     ToolGroup(title: "Organize pages", tools: [
         PDFTool(title: "Organize Pages", glyph: PH.grid,      tint: .indigo, kind: .organize),
@@ -146,10 +146,10 @@ let toolGroups: [ToolGroup] = [
         PDFTool(title: "PDF → Excel",   glyph: PH.table,     tint: .green,   kind: .convert, convertFormat: .csv),
         PDFTool(title: "PDF → ODT",     glyph: PH.fileText,  tint: .indigo,  kind: .convert, convertFormat: .odt),
         PDFTool(title: "PDF → CBZ",     glyph: PH.picture,   tint: .pink,    kind: .convert, convertFormat: .cbz),
-        PDFTool(title: "PDF → PostScript", glyph: PH.printer, tint: .red,    kind: .convert, convertFormat: .postscript),
+        PDFTool(title: "PDF → PostScript", glyph: PH.printer, tint: acRed,  kind: .convert, convertFormat: .postscript),
     ]),
     ToolGroup(title: "Convert to PDF", tools: [
-        PDFTool(title: "Scan to PDF",   glyph: PH.camera,    tint: .red,     kind: .scanToPdf),
+        PDFTool(title: "Scan to PDF",   glyph: PH.camera,    tint: acRed,   kind: .scanToPdf),
         PDFTool(title: "Images → PDF",  glyph: PH.picture,   tint: .pink,    kind: .imagesToPdf),
         PDFTool(title: "Text → PDF",    glyph: PH.textT,     tint: .indigo,  kind: .textToPdf),
         PDFTool(title: "PowerPoint → PDF", glyph: PH.layers, tint: .orange,  kind: .pptToPdf),
@@ -165,11 +165,11 @@ let toolGroups: [ToolGroup] = [
         PDFTool(title: "Document Viewer", glyph: PH.eye,     tint: .indigo,  kind: .viewer),
         PDFTool(title: "Extract Text",  glyph: PH.fileText,  tint: .blue,    kind: .extractText),
         PDFTool(title: "Extract Images", glyph: PH.picture,  tint: .teal,    kind: .extractImages),
-        PDFTool(title: "OCR — Make Searchable", glyph: PH.textT, tint: .red, kind: .ocr),
+        PDFTool(title: "OCR — Make Searchable", glyph: PH.textT, tint: acRed, kind: .ocr),
     ]),
     ToolGroup(title: "QR & Barcode", tools: [
         PDFTool(title: "Make QR / Barcode", glyph: PH.qr,    tint: .indigo,  kind: .makeBarcode),
-        PDFTool(title: "Scan Barcode",  glyph: PH.selection, tint: .red,     kind: .scanBarcode),
+        PDFTool(title: "Scan Barcode",  glyph: PH.selection, tint: acRed,   kind: .scanBarcode),
     ]),
     ToolGroup(title: "Stamp & Sign", tools: [
         PDFTool(title: "Fill Form",     glyph: PH.list,        tint: .blue,   kind: .fillForm),
@@ -181,7 +181,7 @@ let toolGroups: [ToolGroup] = [
     ToolGroup(title: "Security", tools: [
         PDFTool(title: "Protect PDF",   glyph: PH.lock,        tint: .indigo,  kind: .protectPDF),
         PDFTool(title: "Unlock PDF",    glyph: PH.lockOpen,    tint: .green,   kind: .unlockPDF),
-        PDFTool(title: "Redact",        glyph: PH.eraser,      tint: .red,     kind: .redact),
+        PDFTool(title: "Redact",        glyph: PH.eraser,      tint: acRed,   kind: .redact),
         PDFTool(title: "Remove Scripts", glyph: PH.terminal,   tint: .orange,  kind: .stripJS),
         PDFTool(title: "Permissions",   glyph: PH.shieldCheck, tint: .gray,    kind: .permissions),
     ]),
@@ -208,7 +208,7 @@ extension PDFTool {
     }
 }
 
-private let acrobatRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let acrobatRed = acRed
 
 // MARK: - Tools screen
 

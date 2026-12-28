@@ -9,7 +9,7 @@ import SwiftUI
 import PencilKit
 import PhotosUI
 
-private let fsRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let fsRed = acRed
 
 // MARK: - Model
 
@@ -471,7 +471,7 @@ struct SignaturePanel: View {
     @State private var showPad = false
 
     private let cols = [GridItem(.adaptive(minimum: 150), spacing: 12)]
-    private let red = Color(red: 0.85, green: 0.13, blue: 0.13)
+    private let red = acRed
 
     var body: some View {
         NavStack {
@@ -801,7 +801,7 @@ struct StampPanel: View {
     @State private var showEditor = false
 
     private let cols = [GridItem(.adaptive(minimum: 150), spacing: 12)]
-    private let red = Color(red: 0.85, green: 0.13, blue: 0.13)
+    private let red = acRed
 
     var body: some View {
         NavStack {

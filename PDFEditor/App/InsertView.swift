@@ -6,7 +6,7 @@
 import SwiftUI
 import UniformTypeIdentifiers
 
-private let insRed = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let insRed = acRed
 
 struct InsertView: View {
     let input: URL

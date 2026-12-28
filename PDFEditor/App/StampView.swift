@@ -5,7 +5,7 @@
 
 import SwiftUI
 
-private let acrobatRed4 = Color(red: 0.85, green: 0.13, blue: 0.13)
+private let acrobatRed4 = acRed
 
 enum StampMode { case watermark, pageNumbers }
 
