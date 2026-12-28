@@ -1,0 +1,30 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Onest;font-weight:900;src:url(../../PDFEditor/Resources/Fonts/Onest-Black.ttf)}
+html,body{margin:0;background:#A42516}
+svg{display:block}
+</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#A42516"/>
+  <!-- deeper sweep, bottom right -->
+  <circle cx="1024" cy="1024" r="640" fill="#8F1C0F"/>
+  <g transform="translate(0,-24)">
+  <!-- page, bleeding off the left edge -->
+  <path d="M-80 150 H420 L590 320 V620 A80 80 0 0 1 510 700 H-80 Z" fill="#fff"/>
+  <path d="M420 150 L590 320 H480 Q420 320 420 260 Z" fill="#E7C4BD"/>
+  <!-- text lines -->
+  <rect x="90" y="262" width="250" height="44" rx="22" fill="#A42516"/>
+  <rect x="90" y="556" width="210" height="44" rx="22" fill="#E3B5AD"/>
+  <!-- the line being edited -->
+  <rect x="78" y="368" width="424" height="128" fill="#F6E3DF"/>
+  <rect x="78" y="368" width="424" height="128" fill="none" stroke="#A42516" stroke-width="10"/>
+  <rect x="108" y="410" width="250" height="44" rx="22" fill="#A42516"/>
+  <rect x="388" y="388" width="14" height="88" rx="7" fill="#1B1210"/>
+  <g fill="#A42516">
+    <rect x="58" y="348" width="40" height="40"/><rect x="482" y="348" width="40" height="40"/>
+    <rect x="58" y="476" width="40" height="40"/><rect x="482" y="476" width="40" height="40"/>
+  </g>
+  </g>
+  <text x="948" y="916" text-anchor="end" font-family="Onest" font-weight="900" font-size="262" letter-spacing="-4" fill="#fff">PDF</text>
+</svg>
